@@ -1,0 +1,10 @@
+cd ~/Projects/Attrition
+cat > .gitignore << 'EOF'
+.venv/
+data/
+*.zip
+submission.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+EOF
